@@ -1,4 +1,5 @@
 docs/index.html -text whitespace=cr-at-eol linguist-generated=true
+docs/mobile.html -text whitespace=cr-at-eol linguist-generated=true
 docs/assets/** -text whitespace=cr-at-eol linguist-generated=true
 docs/assets/*.bin binary
 docs/assets/*.webp binary
